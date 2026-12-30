@@ -1,5 +1,5 @@
-# Are you Bangalore ready?
+# Think you can drive in Bangalore?
 
-A browser driving game about Bangalore streets. This holds only the built game.
+The game has moved. Play: https://can-you-drive-bangalore.vercel.app/
 
-Play: https://nagarjunvishwakarma.github.io/are-you-bangalore-ready/
+This page only sends old links to the new address.
