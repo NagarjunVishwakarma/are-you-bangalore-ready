@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Are you Bangalore ready?</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-BtUn4ACQ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CKYHLt4J.css">
+    <script type="module" crossorigin src="./assets/index-pn6qJNS-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-ChLMtp6r.css">
   </head>
   <body>
     <main id="game"></main>
@@ -14,7 +14,8 @@
     <section class="panel sign help" id="help" aria-label="Controls">
       <h1 id="street-name"></h1>
       <p>Keep left</p>
-      <dl>
+      <dl id="keys">
+        <dt>Esc or M</dt><dd>Pause</dd>
         <dt>W or ↑</dt><dd>Accelerate</dd>
         <dt>S or ↓</dt><dd>Brake<span class="automatic-only">. Stop, then press again to reverse</span></dd>
         <dt class="manual-only">L</dt><dd class="manual-only">Clutch. Hold it to change gear or stop</dd>
@@ -24,10 +25,11 @@
         <dt>C</dt><dd>Change view</dd>
         <dt>N</dt><dd>Sound on or off</dd>
         <dt>R</dt><dd>Restart</dd>
-        <dt>M</dt><dd>Change street</dd>
         <dt>H</dt><dd>Show or hide this</dd>
       </dl>
     </section>
+
+    <button class="panel pause-open" id="pause-open">Pause <span>Esc</span></button>
 
     <div class="bubbles" id="bubbles" lang="kn" aria-hidden="true"></div>
     <div class="panel sign message" id="message">
@@ -52,6 +54,26 @@
         </div>
       </div>
     </section>
+
+    <dialog class="pause" id="pause" aria-labelledby="pause-title">
+      <section class="sign board-sign" id="pause-menu">
+        <h2 id="pause-title">Paused</h2>
+        <div class="choices">
+          <button class="choice main" id="pause-resume">Keep driving</button>
+          <button class="choice" id="pause-restart">Restart street</button>
+          <button class="choice" id="pause-settings-open">Sound and controls</button>
+          <button class="choice" id="pause-leave">Pick another place</button>
+        </div>
+      </section>
+      <section class="sign board-sign wide" id="pause-settings" hidden>
+        <h2 id="pause-settings-title">Sound and controls</h2>
+        <div class="choices">
+          <button class="choice" id="pause-sound"></button>
+          <div id="pause-keys"></div>
+          <button class="choice main" id="pause-back">Back</button>
+        </div>
+      </section>
+    </dialog>
 
     <dialog class="finish" id="ending" aria-labelledby="ending-street">
       <div class="stage">
