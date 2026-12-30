@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Are you Bangalore ready?</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index--WNbISUE.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B4xfv-su.css">
+  </head>
+  <body>
+    <main id="game"></main>
+
+    <section class="panel sign help" id="help" aria-label="Controls">
+      <h1 id="street-name"></h1>
+      <p>Keep left</p>
+      <dl>
+        <dt>W or ↑</dt><dd>Accelerate</dd>
+        <dt>S or ↓</dt><dd>Brake<span class="automatic-only">. Stop, then press again to reverse</span></dd>
+        <dt class="manual-only">L</dt><dd class="manual-only">Clutch. Hold it to change gear or stop</dd>
+        <dt class="manual-only">E and Q</dt><dd class="manual-only">Gear up and gear down. Below Neutral is Reverse</dd>
+        <dt>A D or ← →</dt><dd>Steer</dd>
+        <dt>T</dt><dd>Manual or automatic</dd>
+        <dt>C</dt><dd>Change view</dd>
+        <dt>N</dt><dd>Sound on or off</dd>
+        <dt>R</dt><dd>Restart</dd>
+        <dt>M</dt><dd>Change street</dd>
+        <dt>H</dt><dd>Show or hide this</dd>
+      </dl>
+    </section>
+
+    <div class="bubbles" id="bubbles" lang="kn" aria-hidden="true"></div>
+    <div class="panel sign message" id="message">
+      <span class="lamps" aria-hidden="true"><i></i><i></i><i></i></span>
+      <p id="message-text" role="status"></p>
+    </div>
+    <p class="panel speech" id="speech" role="status"></p>
+
+    <section class="dials" aria-label="Dashboard">
+      <p class="coach" id="coach" role="status"></p>
+      <div class="reading">
+        <div class="gear" id="gear"></div>
+        <div><span class="speed" id="speed">0</span> <span class="unit">km/h</span></div>
+        <div class="revs manual-only">Engine<div class="track"><div class="fill" id="revs"></div></div></div>
+      </div>
+      <div class="feet">
+        <div class="footwell" id="footwell"></div>
+        <div class="pedals">
+          <div class="pedal">Clutch<div class="track"><div class="fill" id="clutch"></div></div></div>
+          <div class="pedal">Brake<div class="track"><div class="fill" id="brake"></div></div></div>
+          <div class="pedal">Accelerate<div class="track"><div class="fill" id="throttle"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="finish" id="ending" aria-labelledby="ending-street">
+      <div class="stage">
+        <article class="sheet" id="sheet">
+          <div class="under"><div class="paper" id="paper"></div></div>
+          <header>
+            <div>
+              <p>Are you Bangalore ready?</p>
+              <h2 id="ending-street"></h2>
+            </div>
+            <p id="ending-last"></p>
+          </header>
+          <div class="body">
+            <ul id="ending-results"></ul>
+            <div>
+              <p class="score"><b id="ending-score"></b><span id="ending-sub"></span></p>
+              <div class="spot"><div id="mark"><img id="stamp" alt="" /></div></div>
+            </div>
+          </div>
+          <div class="note" id="ending-note"></div>
+          <div class="actions" id="ending-actions">
+            <button class="push" id="share"></button>
+            <button class="push" id="again">Drive again</button>
+            <button class="push" id="change">Change street</button>
+          </div>
+        </article>
+      </div>
+      <p class="unseen" id="ending-said" role="status"></p>
+      <button class="push skip" id="skip" autofocus>Skip</button>
+    </dialog>
+
+    <dialog class="picker" id="picker" aria-labelledby="picker-title">
+      <div class="board">
+        <header>
+          <h2 id="picker-title">Are you Bangalore ready?</h2>
+          <p>Pick an area and drive it.</p>
+        </header>
+        <div class="areas" id="areas"></div>
+        <p class="credit">Real streets are simplified. Road layout © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap contributors</a>.</p>
+      </div>
+    </dialog>
+
+    <p class="failure">This game needs 3D graphics, and they didn't start in this browser. Try updating it, or open the link in Chrome.</p>
+  </body>
+</html>
