@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Are you Bangalore ready?</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-pn6qJNS-.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-ChLMtp6r.css">
+    <script type="module" crossorigin src="./assets/index-J6TF3JtA.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DXKnjE4m.css">
   </head>
   <body>
     <main id="game"></main>
@@ -113,6 +113,26 @@
         </header>
         <div class="areas" id="areas"></div>
         <p class="credit">Real streets are simplified. Road layout © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap contributors</a>.</p>
+      </div>
+    </dialog>
+
+    <dialog class="loading" id="loading" aria-labelledby="loading-name" tabindex="-1">
+      <div class="map">
+        <svg viewBox="0 0 1440 900" aria-hidden="true">
+          <path class="blocks" d="M290 280h240v160h-240zM590 500h240v160h-240zM890 280h240v160h-240zM590 60h240v160h-240zM1190 500h160v160h-160zM-40 500h270v160h-270zM890 720h240v160h-240z" />
+          <path class="streets" d="M-2000 250H3400M-2000 470H3400M-2000 690H3400M-2000 -190H3400M-2000 1130H3400M260-1400V2300M560-1400V2300M860-1400V2300M1160-1400V2300M-340-1400V2300M1780-1400V2300M-440 200L560 40M560 40L1200-62M860 860L2000 290" />
+          <path class="route" d="M260 690H560V470H1160V250" />
+          <path class="route done" id="route-done" d="M260 690H560V470H1160V250" />
+          <g class="pin"><path d="M260 684c-22-30-34-44-34-64a34 34 0 1 1 68 0c0 20-12 34-34 64z" /><text x="260" y="630">A</text></g>
+          <g class="pin end"><path d="M1160 244c-22-30-34-44-34-64a34 34 0 1 1 68 0c0 20-12 34-34 64z" /><text x="1160" y="190">B</text></g>
+          <g class="you" id="route-you"><circle r="44" /><path d="M34 0L-22-28L-10 0L-22 28Z" /></g>
+        </svg>
+        <div class="map-card">
+          <p class="map-percent" id="loading-percent">0%</p>
+          <h2 id="loading-name"></h2>
+          <p id="loading-line" role="status"></p>
+          <button class="choice main" id="loading-again" hidden>Try again</button>
+        </div>
       </div>
     </dialog>
 
